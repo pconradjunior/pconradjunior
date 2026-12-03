@@ -1,3 +1,5 @@
+**English** · [Português (BR)](README.pt-BR.md)
+
 # Hi, I'm Pedro 👋
 
 IT Analyst at **Universidade Federal do Pampa**. I build the systems that
