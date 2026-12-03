@@ -1,49 +1,63 @@
 **English** · [Português (BR)](README.pt-BR.md)
 
-# Hi, I'm Pedro 👋
+# Pedro Conrad Jr
 
-IT Analyst at **Universidade Federal do Pampa**. I build the systems that
-institutional processes depend on — ERPs with 50+ integrated modules, and
-apps published for Android and iOS.
+**Software Engineer · Full Stack Developer · Software Architect**
 
-**20+ years** building software · **50+ projects** delivered · **35k+** app downloads
+I build the institutional systems a federal university runs on — a 50+ module
+ERP, academic management and certificate validation systems, and mobile apps
+with 35k+ downloads. 20+ years in software, from requirements and data modeling
+to architecture and technical leadership.
 
-## Tech Stack
+IT Analyst at Universidade Federal do Pampa · Brazil
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## Highlights
 
-### What I work with
+- **20+ years** in software engineering, from requirements to production.
+- **50+ projects** delivered, including a **50+ module institutional ERP**.
+- **35k+ app downloads** across published Android and iOS apps.
+- **Technical leadership** — coordinated technical teams from 2016 to 2019.
 
-- **Institutional systems** — ERP, academic management, research tooling (PHP / CodeIgniter)
-- **Mobile** — Flutter and cross-platform apps shipped to the stores
-- **Databases** — relational modeling and query performance
-- **Architecture & leadership** — technical decisions and team coordination
+## Areas of Expertise
 
-## Selected Work
+**Consolidated**
 
-Most of my work runs on private institutional infrastructure. The public repos
-here are the smaller pieces. The full portfolio, with case studies and apps:
+- **Software Engineering & Architecture** — institutional systems, data modeling, requirements and technical leadership.
+- **Full Stack Development** — PHP/CodeIgniter backends, JavaScript front ends, relational databases and REST APIs.
+- **Mobile Development** — Flutter and Dart apps published for Android and iOS.
+- **Reverse Engineering & System Integration** — legacy systems, web APIs, biometric hardware and certificate validation.
 
-**[Portfolio →](https://pconradjunior.github.io)**
+**Exploring**
 
-| Repository | Stack | What it is |
+- **Artificial Intelligence & Developer Tools** — LLM-assisted workflows, spec-driven development with agents and internal tooling.
+
+## Technology Stack
+
+- **Backend & data** — PHP, CodeIgniter, Node.js, MySQL, PostgreSQL, SQL, DB2
+- **Mobile** — Flutter, Dart, Android, iOS
+- **Frontend** — JavaScript, HTML, CSS
+- **Infrastructure & tooling** — Docker, Git, CI, Firebase
+
+## Selected Projects
+
+| Project | Stack | What it is |
 |---|---|---|
-| [**flutter_face_detection**](https://github.com/pconradjunior/flutter_face_detection) | Dart, Flutter | Multi-user face recognition, with biometric revalidation, running fully on-device |
-| [**node-jrs**](https://github.com/pconradjunior/node-jrs) | JavaScript, Node | `json-rest-server`: RESTful server over JSON for dev and prototyping. npm package + standalone binary. PT/EN docs, changelog, CI |
-| [**verifica_versao**](https://github.com/pconradjunior/verifica_versao) | Dart, Flutter | Checks whether an app needs updating, from a JSON response on your backend |
-| [**pconradjunior.github.io**](https://github.com/pconradjunior/pconradjunior.github.io) | HTML, JS, CSS | This portfolio — statically built from JSON, PT/EN |
+| [**flutter_face_detection**](https://github.com/pconradjunior/flutter_face_detection) | Dart, Flutter | Multi-user face recognition with biometric revalidation, running fully on-device |
+| [**node-jrs**](https://github.com/pconradjunior/node-jrs) | Node.js | Node.js port of `json_rest_server`: JSON-backed REST API for prototyping, with auth, pagination, uploads and broadcast. CLI and standalone binary (beta) |
+| [**verifica_versao**](https://github.com/pconradjunior/verifica_versao) | Dart, Flutter | Reference implementation for forced and optional app updates, driven by a backend JSON response |
+| [**pconradjunior.github.io**](https://github.com/pconradjunior/pconradjunior.github.io) | HTML, JavaScript | Bilingual portfolio statically generated from JSON |
+
+Institutional systems (ERP, academic management, certificate validation) and
+the published apps are documented in the [portfolio](https://pconradjunior.github.io).
+
+## Writing & Knowledge Sharing
+
+I write about software engineering, Flutter, AI-assisted development and career
+on [Medium](https://medium.com/@pconradjunior), and have published work at
+WTICIFES (2011, 2012 and 2026). Recent articles cover spec-driven development
+with AI agents, reverse engineering web APIs with Playwright, and Flutter build
+performance.
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pconradjunior)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pconradjunior)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pedrojunior.dev)
+[GitHub](https://github.com/pconradjunior) · [Portfolio](https://pconradjunior.github.io) · [LinkedIn](https://linkedin.com/in/pconradjunior) · [Medium](https://medium.com/@pconradjunior)
